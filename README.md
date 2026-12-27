@@ -1,14 +1,24 @@
-# Deep-Learning
-Marmara ÜNİ - YZO - Vedat TOPUZ
+# 🧠 Deep-Learning
+
+Marmara Üniversitesi, Yapay Zeka Operatörlüğü (YZO) programı **Derin Öğrenme** dersi çalışmalarım.
+**Ders hocası:** Vedat Topuz · **Araçlar:** Python, TensorFlow / Keras, scikit-learn
 
 ## Çalışmalar
 
-| Klasör / dosya | Konu |
-|---|---|
-| [perceptron.py](perceptron.py) | Perceptron ile AND kapısı |
-| [ödev1](ödev1) | Ödev 1: Regresyonda ağ meta parametrelerinin etkisi (Python kodu ve rapor) |
-| [DL-Meta-Parametre](DL-Meta-Parametre) | Meta parametre analizi (notebook, grafikler ve rapor) |
-| [ödev2](ödev2) | Ödev 2: Diyabet veri seti ile tahmin |
-| [DL-İMDB](DL-İMDB) | IMDb veri seti ile duygu analizi (LSTM, v1 ve v2) |
-| [DL-Karaciger](DL-Karaciger) | Karaciğer hastalığı veri seti: derin öğrenme ve makine öğrenmesi karşılaştırması |
-| [DL-Jetson-TX2](DL-Jetson-TX2) | NVIDIA Jetson TX2 üzerinde IMDB dropout çalışması ([kendi reposu](https://github.com/muhammedhasancolak-stack/derin-ogrenme-jetson-tx2-imdb-dropout)) |
+| Çalışma | Ne yapıldı? | Sonuç |
+|---|---|---|
+| [Perceptron](perceptron.py) | AND kapısı, kütüphane kullanmadan | Hata sıfırlanana kadar eğitim |
+| [Ödev 1](ödev1) | Regresyonda ağ meta parametrelerinin etkisi | Kod ve rapor |
+| [Meta parametre analizi](DL-Meta-Parametre) | Aynı problemin notebook hali, 6 deney | [Grafikler](DL-Meta-Parametre/grafikler) ve rapor |
+| [Ödev 2: Diyabet](ödev2) | 100.000 kayıtla diyabet tahmini, 5 farklı değişiklik | F1 **0,80** · AUC **0,98** |
+| [IMDb duygu analizi](DL-İMDB) | Film yorumlarını LSTM ile sınıflandırma | Doğruluk **%86,5** · AUC **0,94** ([v2 sonuçları](DL-İMDB/sonuclar_v2)) |
+| [Karaciğer hastalığı](DL-Karaciger) | Keras MLP, Random Forest ve SVM karşılaştırması | Notebook |
+| [NVIDIA Jetson TX2](DL-Jetson-TX2) | IMDB modelinde dropout ile aşırı öğrenmeyi azaltma, kart üzerinde eğitim | Doğruluk **%88,4** |
+
+> Jetson çalışmasının [ayrı bir reposu](https://github.com/muhammedhasancolak-stack/derin-ogrenme-jetson-tx2-imdb-dropout) da var.
+
+## Öne çıkan grafik
+
+Ödev 2'deki deneylerin karşılaştırması:
+
+![Diyabet deneylerinin metrik karşılaştırması](ödev2/karsilastirma_grafikleri.png)

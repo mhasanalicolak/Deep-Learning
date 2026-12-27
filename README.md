@@ -16,9 +16,3 @@ Marmara Üniversitesi, Yapay Zeka Operatörlüğü (YZO) programı **Derin Öğr
 | [NVIDIA Jetson TX2](Jetson-TX2) | IMDB modelinde dropout ile aşırı öğrenmeyi azaltma, kart üzerinde eğitim | Doğruluk **%88,4** |
 
 > Jetson çalışmasının [ayrı bir reposu](https://github.com/muhammedhasancolak-stack/derin-ogrenme-jetson-tx2-imdb-dropout) da var.
-
-## Öne çıkan grafik
-
-Ödev 2'deki deneylerin karşılaştırması:
-
-![Diyabet deneylerinin metrik karşılaştırması](Diyabet/karsilastirma_grafikleri.png)

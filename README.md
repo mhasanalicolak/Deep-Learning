@@ -15,4 +15,4 @@ Marmara Üniversitesi, Yapay Zeka Operatörlüğü (YZO) programı **Derin Öğr
 | [Karaciğer hastalığı](Karaciger) | Keras MLP, Random Forest ve SVM karşılaştırması | Notebook |
 | [NVIDIA Jetson TX2](Jetson-TX2) | IMDB modelinde dropout ile aşırı öğrenmeyi azaltma, kart üzerinde eğitim | Doğruluk **%88,4** |
 
-> Jetson çalışmasının [ayrı bir reposu](https://github.com/muhammedhasancolak-stack/derin-ogrenme-jetson-tx2-imdb-dropout) da var.
+> Jetson çalışmasının [ayrı bir reposu](https://github.com/mhasanalicolak/derin-ogrenme-jetson-tx2-imdb-dropout) da var.
